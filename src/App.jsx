@@ -23,6 +23,7 @@ export default function App() {
             <Route path="/events/new" element={<CreateEvent />} />
             <Route path="/events/:id" element={<EventDetails />} />
             <Route path="/events/:id/register" element={<EventRegistration />} />
+            <Route path="/registration" element={<Dashboard />} />
             <Route path="/dashboard" element={<Dashboard />} />
             <Route path="*" element={<NotFound />} />
           </Route>

@@ -19,7 +19,7 @@ export default function Footer() {
             <li><Link className="hover:text-white" to="/">Home</Link></li>
             <li><Link className="hover:text-white" to="/events">Explore Events</Link></li>
             <li><Link className="hover:text-white" to="/events/new">Create Event</Link></li>
-            <li><Link className="hover:text-white" to="/dashboard">My Registrations</Link></li>
+            <li><Link className="hover:text-white" to="/registration">My Registrations</Link></li>
           </ul>
         </nav>
       </div>

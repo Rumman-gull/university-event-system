@@ -36,7 +36,7 @@ export default function EventDetails() {
         <div className="flex items-center gap-2 rounded-lg bg-success/10 px-4 py-3 font-heading text-sm font-bold text-success">
           <CheckCircle2 size={18} aria-hidden="true" /> Registered
         </div>
-        <Link to="/dashboard" className="btn btn-outline w-full">View My Registrations</Link>
+        <Link to="/registration" className="btn btn-outline w-full">View My Registrations</Link>
       </>
     )
   } else if (past) {

@@ -33,7 +33,7 @@ describe('registration flow', () => {
     }
     await fill()
     expect(await screen.findByText('Registration Successful!')).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'My Registration' })).toHaveAttribute('href', '/dashboard')
+    expect(screen.getByRole('link', { name: 'My Registration' })).toHaveAttribute('href', '/registration')
     unmount()
 
     // Persisted after a "refresh" (new mount)
@@ -42,7 +42,7 @@ describe('registration flow', () => {
     expect((await screen.findAllByText(/already registered/i)).length).toBeGreaterThan(0)
     second.unmount()
 
-    renderAt('/dashboard')
+    renderAt('/registration')
     expect(screen.getByText('Annual Technology Summit')).toBeInTheDocument()
     const cancelButton = screen.getByRole('button', { name: /cancel registration for annual/i })
     await user.click(cancelButton)
@@ -187,7 +187,7 @@ describe('registration flow', () => {
     expect(await screen.findByRole('heading', { name: 'Registration Successful!' })).toBeInTheDocument()
     unmount()
 
-    renderAt('/dashboard')
+    renderAt('/registration')
     expect(screen.getByText('Campus Open Day')).toBeInTheDocument()
     expect(JSON.parse(localStorage.getItem(CUSTOM_EVENTS_STORAGE_KEY))).toHaveLength(1)
     expect(JSON.parse(localStorage.getItem(STORAGE_KEY))).toHaveLength(1)

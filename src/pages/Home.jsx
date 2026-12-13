@@ -38,7 +38,7 @@ export default function Home() {
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link to="/events" className="btn btn-primary btn-lg">Explore Events <ArrowRight size={18} aria-hidden="true" /></Link>
-              <Link to="/dashboard" className="btn btn-outline btn-lg">My Registrations</Link>
+              <Link to="/registration" className="btn btn-outline btn-lg">My Registrations</Link>
             </div>
           </div>
 

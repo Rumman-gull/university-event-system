@@ -7,7 +7,7 @@ const links = [
   { to: '/', label: 'Home', end: true },
   { to: '/events', label: 'Explore Events' },
   { to: '/events/new', label: 'Create Event' },
-  { to: '/dashboard', label: 'My Registrations' },
+  { to: '/registration', label: 'My Registrations' },
 ]
 
 const linkClass = ({ isActive }) =>
