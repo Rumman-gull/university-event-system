@@ -33,6 +33,7 @@ describe('registration flow', () => {
     }
     await fill()
     expect(await screen.findByText('Registration Successful!')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'My Registration' })).toHaveAttribute('href', '/dashboard')
     unmount()
 
     // Persisted after a "refresh" (new mount)

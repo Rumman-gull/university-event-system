@@ -49,7 +49,7 @@ export default function EventRegistration() {
           <h1 className="mt-5 text-2xl font-extrabold">Registration Successful!</h1>
           <p className="mt-2 text-ink-soft">You&rsquo;re successfully registered for {event.title}.</p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:justify-center">
-            <Link to="/dashboard" className="btn btn-primary">View My Registrations</Link>
+            <Link to="/dashboard" className="btn btn-primary">My Registration</Link>
             <Link to="/events" className="btn btn-outline">Explore More Events</Link>
           </div>
         </div>
